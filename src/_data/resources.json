@@ -1258,6 +1258,12 @@
 			"url": "https://www.chart2music.com"
 		},
 		{
+			"title": "EAA WCAG Action",
+			"description": "Zero-dependency MIT GitHub Action and Node.js CLI for checking static HTML builds and live URLs against 14 deterministic WCAG 2.2 AA and EU EAA rules with JSON and SARIF output.",
+			"additional": "Alexey Pavlov",
+			"url": "https://github.com/limbslayer5/eaa-wcag-action"
+		},
+		{
 			"title": "Guidepup",
 			"description": "Screen reader driver for test automation.",
 			"additional": "Craig Morten",
